@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/reckoning-moment.png" alt="The Reckoning Moment: we're already in the acceleration zone" width="900">
-</p>
-
-<p align="center">
   <img src="assets/loop-gears.png" alt="One loop, three gears: Research-to-Product Loop with Deep Research, /grill-me and Auto-Build" width="900">
 </p>
 
 <p align="center">
   <img src="assets/plan.png" alt="3 domains, one designed loop: Multi-Agent Core for Korea AI for All, Legal AI, Medical AI on the Research-to-Product Loop" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/reckoning-moment.png" alt="The Reckoning Moment: we're already in the acceleration zone" width="900">
 </p>
 
 #### Stack
