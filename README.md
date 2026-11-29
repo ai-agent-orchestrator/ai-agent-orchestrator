@@ -1,29 +1,14 @@
-<p align="center"><b>Run 3 multi-agent systems as one</b> <i>(more coming)</i></p>
-
 <p align="center">
-Spend less time on mechanical work.<br>
-Spend more on research, strategy, decisions and action.<br>
-Across a wide and deep range of areas.
+  <img src="assets/reckoning-moment.png" alt="The Reckoning Moment: we're already in the acceleration zone" width="900">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ai-agent-orchestrator/ai-multi-agent-orchestration/main/assets/diagrams/three-gears-dark.png" alt="Multi-Agent Orchestrator, Researcher, NightCoder" width="760">
+  <img src="assets/loop-gears.png" alt="One loop, three gears: Research-to-Product Loop with Deep Research, /grill-me and Auto-Build" width="900">
 </p>
 
-### ***Regulated AI Strategist & Solutions Architect (Healthcare · Legal · Public Policy)***
-
-*Bridging medical expertise, legal/administrative structuring, and secure multi-agent AI architectures to drive enterprise adoption and policy alignment.*
-
-- **2026 | Autonomous AI Engine & Domain Validation:** Built a proprietary multi-agent orchestration workflow (*Researcher–NightCoder–Life Balancer*) and deployed commercial-grade Legal & Medical AI engines engineered with strict security guardrails and token-cost governance.
-- **2027 | Market Expansion & Enterprise/Policy Leadership:** Scaling domain-specific AI solutions across healthcare, legal, and public sectors—driving B2B/B2G strategic partnerships, regulatory compliance, and market commercialization.
-
-| | Agent 1 · Researcher w/ Filter Engine | Agent 2 · NightCoder Relay | Agent 3 · Multi-Agent Orchestrator |
-| --- | --- | --- | --- |
-| Job | turn feeds and long AI-chat drafts into reviewed research and decisions | compress weeks of coding into days | turn results into daily and weekly action, keep life areas in balance |
-| Agents | Google Lite (serverless + 24/7 mobile + tablet) + own filter engine (swappable) + Google AI | Claude: CTO = Fable + Opus; coder = Sonnet | Owner (HITL) + Google AI + swappable tools (agent extension) |
-| Core idea | a free local filter first; paid search only on what survives | Google draft → Opus design → Fable review + refactoring → Sonnet coding | three clear roles, one checklist, a weekly look back |
-| Human step | approve what leaves the device, decide | review and merge | set priorities, act |
-| Status | pipeline built and offline-tested; engine being rebuilt | in daily use; v2.2 in development | concept design, private |
+<p align="center">
+  <img src="assets/plan.png" alt="3 domains, one designed loop: Multi-Agent Core for Korea AI for All, Legal AI, Medical AI on the Research-to-Product Loop" width="900">
+</p>
 
 #### Stack
 
