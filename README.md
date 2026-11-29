@@ -1,3 +1,16 @@
+**“Prompt → code → eyeball it → re-prompt” is the dumb loop.**
+
+vs.
+
+**The Smart, Designed Loop**<br>
+Deep Research → Intensive Grilling (`/grill-me`) → Lock the Spec (`SPEC.md`) + Verification Rules (`CLAUDE.md`) → Build → Verify → Compound ↻
+
+**Coding is a commodity.** Without a designed loop, coding itself is just waste.
+
+**Stop accumulating code. Start compounding certainty.**
+
+---
+
 <p align="center">
   <img src="assets/loop-gears.png" alt="One loop, three gears: Research-to-Product Loop with Deep Research, /grill-me and Auto-Build" width="900">
 </p>
