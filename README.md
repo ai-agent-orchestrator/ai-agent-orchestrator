@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/plan.png" alt="3 domains, one designed loop: Multi-Agent Core for Korea AI for All, Legal AI, Medical AI on the Research-to-Product Loop" width="900">
+  <img src="assets/plan.png" alt="3 domains, one designed loop: Multi-Agent Core for Korea AI for All, Legal AI, Medical AI, built with medical and legal domain and regulation know-how" width="900">
 </p>
 
 <p align="center">
