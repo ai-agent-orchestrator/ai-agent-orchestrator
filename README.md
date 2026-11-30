@@ -1,4 +1,4 @@
-**01 / HITL alone gets no free pass. Prompt → coding → eyeball → re-prompt is a dumb idea.**
+**01 / HITL alone gets no free pass. Prompt → coding → eyeball → re-prompt is a dumb idea.🤯🙈😓🐌🐌 **
 
 **Multidimensional human insight still has a place in the market, though (e.g., regulatory, behavioral, and domain-ontology insight).**
 
