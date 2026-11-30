@@ -10,9 +10,9 @@
   <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
 </p>
 
-<h4>⭐ Current Keyword Corner </h4>
+<h4>⭐ Current Keyword Corner (2wks evolution rule applied !! 😎🥰🤩  </h4>
 
-| **[NemoClaw](https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/SECURITY_CONTROLS.md)** | **Own Loop + Graph Setup** | **모두의 AI · AI for All** |
+| **[NemoClaw](https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/SECURITY_CONTROLS.md)** | **Own Loop + Graph Setup** | **모두의 AI · Korean government-backed AI-for-All ** |
 | :---: | :---: | :---: |
 | Security for multi-agent systems. | Build and evolve my own Loop + Graph. | Korea’s nationwide, government-backed AI-for-All experiment — launching Dec 15th (target). |
 | [Multi-Agent Orchestration Security Controls](https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/SECURITY_CONTROLS.md) | [Loop + Graph field guide](docs/loop-graph-dark.pdf) · [Presentation visual](assets/three-domains-evolution.png) | Market research into Korea's nationwide public AI experiment. |
