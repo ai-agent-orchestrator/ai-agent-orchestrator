@@ -7,9 +7,9 @@ Deep Research → Intensive Grilling (`/grill-me`) → Lock the Spec (`SPEC.md`)
 
 **Coding is a commodity. Random prompting is a recipe for rework and low quality.**
 
-**Loop + Graph is the foundation for compounding quality.**
+**Fast evolution in a fast-moving market.**
 
-**Design Loop + Graph with AI. Elevate human thinking. Compound verified progress.**
+**designed + grilled + feedbacked Loop + Graph**
 
 AI helps design and run the structure: research, decompose, build, test and surface evidence. People use that structure for higher-order thinking: frame the problem, challenge assumptions, shape the architecture and make consequential judgments.
 
@@ -22,22 +22,18 @@ AI helps design and run the structure: research, decompose, build, test and surf
 ---
 
 <p align="center">
-  <img src="assets/loop-feedback-v2.png" alt="A designed loop connects research, grilling, specs, building, verification and learning, with human and AI feedback improving the next cycle" width="900">
-</p>
-
-**The loop creates room for higher-order thinking.** AI investigates, executes checks and surfaces failure evidence. People frame the problem, challenge assumptions and resolve tradeoffs. Use the resulting feedback to revise the specification and checks, then verify whether the next cycle performs better.
-
-<p align="center">
-  <img src="assets/module-system-v2.png" alt="Zoom in to verify modules, zoom out to integrate and test the whole system, and reuse the foundation across public, legal and medical workflows" width="900">
+  <img src="assets/three-domains-evolution.png" alt="Three domains: Multi-Agent Core for Korea AI for All, Legal AI and Medical AI. Shared regulation-smart, ontology-driven design with own DB and multilayer security, built on a designed, grilled, feedbacked Loop plus Graph for fast evolution in a fast-moving market." width="900">
 </p>
 
 **The graph connects local quality to system quality.** Define module contracts, run independent work in parallel, and verify the joins. Public, legal and medical workflows can share the foundation while retaining their own evidence criteria and targeted human judgment.
 
 <p align="center">
-  <img src="assets/foundation-v2.png" alt="Coding is a commodity. Loop plus Graph is the foundation for compounding quality through module and system verification, human judgment and AI feedback" width="900">
+  <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
 </p>
 
-**The conclusion: Loop + Graph is the foundation for compounding quality.** Design the structure with AI, run it, collect feedback, verify outcomes and improve the structure. Free human attention for higher-order thinking. Retain verified gains in modules, checks and recorded lessons so the next cycle builds on them.
+Chart references: [MIT verification records](https://math.mit.edu/~drew/shortgrh/) and [November 26 reporting on the December 15 target launch](https://stock.thinkpool.com/news/mediaNews/read/mediaNews.do?ct=4&pageNo=1&sn=16991324). The curve is conceptual, and December 15 is a reported target rather than a confirmed simultaneous launch date.
+
+**The conclusion: fast evolution through a designed, grilled, feedback-driven Loop + Graph.** Design the structure with AI, run it, collect feedback, verify outcomes and improve the structure. Retain verified gains in modules, checks and recorded lessons so the next cycle builds on them.
 
 **Stop accumulating code. Start compounding verified progress.**
 
@@ -51,7 +47,7 @@ Technical experience contributes hypotheses, failure patterns and useful questio
 
 **HITL remains part of the Loop + Graph, subject to its rules.** Product and domain judgment can reshape the design, but the resulting intervention must still face verification and feedback. Human input should broaden the system's understanding rather than confine it to what one person already knows. Its contribution is stronger problem framing, better constraints and verified improvements in product outcomes, quality and execution speed.
 
-[Read the three-image explanation and speaker script](docs/loop-graph-story.md).
+[Read the background explanation and speaker script](docs/loop-graph-story.md).
 
 #### Stack
 
