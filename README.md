@@ -1,27 +1,47 @@
-**“Prompt → code → eyeball it → re-prompt” is the dumb loop.** 
+**“Prompt → code → eyeball it → re-prompt” is the dumb loop.**
 
 vs.
 
-**The Smart, Designed Loop + Graph **<br>
+**The Smart, Designed Loop + Graph**<br>
 Deep Research → Intensive Grilling (`/grill-me`) → Lock the Spec (`SPEC.md`) + Verification Rules (`CLAUDE.md`) → Build → Verify → Compound ↻
 
-**Coding is a commodity.** Without a designed loop, coding itself is just waste.
+**Coding is a commodity. Random prompting is a recipe for rework and low quality.**
+
+**Loop + Graph is the foundation for compounding quality.**
+
+**Design Loop + Graph with AI. Elevate human thinking. Compound verified progress.**
+
+AI helps design and run the structure: research, decompose, build, test and surface evidence. People use that structure for higher-order thinking: frame the problem, challenge assumptions, shape the architecture and make consequential judgments.
+
+**HITL + AI has value within that designed system. Human presence alone does not guarantee quality.** The **Loop** repeats execution, verification and learning. The **Graph** connects modules into a working system. Feedback from AI and people updates the design, and evaluations establish whether quality and execution speed improve.
+
+**Zoom in:** build and verify each module. **Zoom out:** compose the whole system and test how its parts work together.
 
 📄 **[Loop + Graph field guide (English PDF, dark mode)](docs/loop-graph-dark.pdf)** — A three-page guide to building a personal agent system with repeatable loops, parallel graphs, verification, and resumable state.
 
 ---
 
 <p align="center">
-  <img src="assets/loop-gears.png" alt="One loop, three gears: Research-to-Product Loop with Deep Research, /grill-me and Auto-Build" width="900">
+  <img src="assets/loop-feedback-v2.png" alt="A designed loop connects research, grilling, specs, building, verification and learning, with human and AI feedback improving the next cycle" width="900">
 </p>
 
-<p align="center">
-  <img src="assets/plan.png" alt="3 domains, one designed loop: Multi-Agent Core for Korea AI for All, Legal AI, Medical AI, built with medical and legal domain and regulation know-how" width="900">
-</p>
+**The loop creates room for higher-order thinking.** AI investigates, executes checks and surfaces failure evidence. People frame the problem, challenge assumptions and resolve tradeoffs. Use the resulting feedback to revise the specification and checks, then verify whether the next cycle performs better.
 
 <p align="center">
-  <img src="assets/reckoning-moment.png" alt="The Reckoning Moment: we're already in the acceleration zone" width="900">
+  <img src="assets/module-system-v2.png" alt="Zoom in to verify modules, zoom out to integrate and test the whole system, and reuse the foundation across public, legal and medical workflows" width="900">
 </p>
+
+**The graph connects local quality to system quality.** Define module contracts, run independent work in parallel, and verify the joins. Public, legal and medical workflows can share the foundation while retaining their own evidence criteria and targeted human judgment.
+
+<p align="center">
+  <img src="assets/foundation-v2.png" alt="Coding is a commodity. Loop plus Graph is the foundation for compounding quality through module and system verification, human judgment and AI feedback" width="900">
+</p>
+
+**The conclusion: Loop + Graph is the foundation for compounding quality.** Design the structure with AI, run it, collect feedback, verify outcomes and improve the structure. Free human attention for higher-order thinking. Retain verified gains in modules, checks and recorded lessons so the next cycle builds on them.
+
+**Stop accumulating code. Start compounding verified progress.**
+
+[Read the three-image explanation and speaker script](docs/loop-graph-story.md).
 
 #### Stack
 
