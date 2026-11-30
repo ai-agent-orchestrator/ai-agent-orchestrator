@@ -41,6 +41,16 @@ AI helps design and run the structure: research, decompose, build, test and surf
 
 **Stop accumulating code. Start compounding verified progress.**
 
+**Where HITL adds value: multidimensional insight, grounded in technical understanding.**
+
+Product, market and domain expertise help define what the Loop + Graph should optimize for. Combined with technical understanding, that insight connects user needs, commercial viability, regulation, data access and operational constraints. It can expose a flawed objective or require redesigning the whole system, even when the code works perfectly.
+
+Regulation is a clear example. If applicable law prohibits the intended use, better code does not make that use permissible. Establishing which requirements actually apply can determine what may be built, which data may be used and how the product must operate. A technical success can still be an unusable product. Domain insight belongs in the specification and architecture from the start.
+
+Technical experience contributes hypotheses, failure patterns and useful questions. It does not confer a veto based on “I have worked this way for ten or fifteen years.” As coding becomes a commodity, years spent implementing familiar patterns carry less weight as a standalone claim to authority. “I have not seen it work” is a reason to investigate, not a sufficient reason to declare it impossible. Ask AI for alternatives, run bounded experiments and compare the evidence.
+
+**HITL remains part of the Loop + Graph, subject to its rules.** Product and domain judgment can reshape the design, but the resulting intervention must still face verification and feedback. Human input should broaden the system's understanding rather than confine it to what one person already knows. Its contribution is stronger problem framing, better constraints and verified improvements in product outcomes, quality and execution speed.
+
 [Read the three-image explanation and speaker script](docs/loop-graph-story.md).
 
 #### Stack
