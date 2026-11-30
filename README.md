@@ -1,13 +1,11 @@
-**“Prompt → code → eyeball it → re-prompt” is the dumb loop.**
+**“Prompt → code → eyeball it → re-prompt” is the dumb loop.** 
 
 vs.
 
-**The Smart, Designed Loop**<br>
+**The Smart, Designed Loop + Graph **<br>
 Deep Research → Intensive Grilling (`/grill-me`) → Lock the Spec (`SPEC.md`) + Verification Rules (`CLAUDE.md`) → Build → Verify → Compound ↻
 
 **Coding is a commodity.** Without a designed loop, coding itself is just waste.
-
-**Stop accumulating code. Start compounding certainty.**
 
 ---
 
