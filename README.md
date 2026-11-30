@@ -10,7 +10,7 @@
   <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
 </p>
 
-#### Current Keyword Corner
+<h4>⭐ Current Keyword Corner </h4>
 
 | **[NemoClaw](https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/SECURITY_CONTROLS.md)** | **Own Loop + Graph Setup** | **모두의 AI · AI for All** |
 | :---: | :---: | :---: |
