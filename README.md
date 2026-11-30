@@ -10,6 +10,13 @@
   <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
 </p>
 
+#### Current Keyword Corner
+
+| **NemoClaw** | **Own Loop + Graph Setup** | **모두의 AI · AI for All** |
+| :---: | :---: | :---: |
+| Security for multi-agent systems. | Build and evolve my own Loop + Graph. | Market research into Korea's nationwide public AI experiment. |
+| | [Loop + Graph field guide](docs/loop-graph-dark.pdf) · [Presentation visual](assets/three-domains-evolution.png) | |
+
 #### Stack
 
 | Area | Tools |
@@ -20,7 +27,7 @@
 | Data | Neo4j (Graph DB / GraphRAG) · PostgreSQL · Chroma (Vector DB) · JPA / SQL |
 | Frontend and ops | React · Vite · Prometheus · Grafana · Postman |
 
-<h4><img src="assets/lumi-star.svg" alt="Lumi" width="28" height="28"> Fun corner</h4>
+<h4>⭐ Fun corner</h4>
 
 | **[Free prompt token saver](https://ai-agent-orchestrator.github.io/prompt-token-saver/)** | **[Tarot reading](https://ai-agent-orchestrator.github.io/karmic-resonance/tarot/?lang=en)** | **[Lumi's dilemma](https://ai-agent-orchestrator.github.io/karmic-resonance/)** |
 | :---: | :---: | :---: |
