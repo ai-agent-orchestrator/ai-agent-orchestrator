@@ -7,6 +7,8 @@ Deep Research → Intensive Grilling (`/grill-me`) → Lock the Spec (`SPEC.md`)
 
 **Coding is a commodity.** Without a designed loop, coding itself is just waste.
 
+📄 **[Loop + Graph field guide (English PDF, dark mode)](docs/loop-graph-dark.pdf)** — A three-page guide to building a personal agent system with repeatable loops, parallel graphs, verification, and resumable state.
+
 ---
 
 <p align="center">
