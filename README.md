@@ -1,5 +1,7 @@
 **01 / HITL alone gets no free pass. Prompt → coding → eyeball → re-prompt is a dumb idea.**
 
+**Multidimensional human insight still has a place in the market, though (e.g., regulatory, behavioral, and domain-ontology insight).**
+
 <p align="center">
   <img src="assets/three-domains-evolution.png" alt="Three domains: Multi-Agent Core for Korea AI for All, Legal AI and Medical AI. Shared regulation-smart, ontology-driven design with own DB and multilayer security, built on a designed, grilled, feedbacked Loop plus Graph for fast evolution in a fast-moving market." width="900">
 </p>
