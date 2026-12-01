@@ -17,18 +17,6 @@
 | Security for multi-agent systems. | Build and evolve my own Loop + Graph. | Korea’s nationwide, government-backed AI-for-All experiment — launching Dec 15th (target). |
 | [Multi-Agent Orchestration Security Controls](https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/SECURITY_CONTROLS.md) | [Loop + Graph field guide](docs/loop-graph-dark.pdf) · [Presentation visual](assets/three-domains-evolution.png) | Market research into Korea's nationwide public AI experiment. |
 
-### My Perspective and Development Principles
-
-> We have already entered the **Acceleration Stage**, where AI develops AI. We are reaching a point where the mathematical community cannot fully understand AI’s proposed solutions to the Riemann Hypothesis.
->
-> I’ve decided to move beyond conventional HITL and **become part of a designed, grilled, and feedbacked Loop + Graph.** Given current market conditions, the reality may be brutal, but I see it as **an opportunity.**
->
-> Within a **Loop + Graph co-designed with AI**, I contribute **insight and judgment**, while working with AI to design, execute, and validate the entire process. This keeps the structure **compounding over time**.
->
-> By staying on the trajectory of this **Compounding Loop + Graph foundation**, I can develop three projects on my own with AI while others need five or six people to deliver one.
->
-> **Like it or not, after seeing the Riemann graph, I’ve come to accept that this is the only realistic path forward for me.**
-
 #### Stack
 
 | Area | Tools |
