@@ -21,7 +21,7 @@
 
 > We have already entered the **Acceleration Stage**, where AI develops AI. We are reaching a point where the mathematical community cannot fully understand AI’s proposed solutions to the Riemann Hypothesis.
 >
-> I’ve decided to move beyond conventional HITL and **become part of a designed, grilled, and feedbacked Loop + Graph.** Given current market conditions, I see this as the most realistic approach: designing development around this structure from the outset. The reality may be brutal, but I see it as **both a threat and an opportunity.**
+> I’ve decided to move beyond conventional HITL and **become part of a designed, grilled, and feedbacked Loop + Graph.** Given current market conditions, I see this as the most realistic approach: designing development around this structure from the outset. The reality may be brutal, but I see it as **both a threat and an opportunity.** Others can keep doing things the way they always have. I don’t care. **This is the path I’ve chosen.**
 >
 > Within a **Loop + Graph co-designed with AI**, humans contribute **insight and judgment**. We design, execute, and validate the entire process together with AI, sustaining a structure that **compounds over time**.
 >
