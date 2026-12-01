@@ -21,13 +21,13 @@
 
 > We have already entered the **Acceleration Stage**, where AI develops AI. We are reaching a point where the mathematical community cannot fully understand AI’s proposed solutions to the Riemann Hypothesis.
 >
-> I’ve decided to move beyond conventional HITL and **become part of a designed, grilled, and feedbacked Loop + Graph.** For me, this is a clear-eyed response to current market conditions: build development around this structure from the outset. The reality can be brutal. I see **both the threat and the opportunity**, and I’ve chosen to act accordingly. Others can keep doing things the way they always have. I don’t care. **This is the path I’ve chosen.**
+> I’ve decided to move beyond conventional HITL and **become part of a designed, grilled, and feedbacked Loop + Graph.** Given current market conditions, I see this as the most realistic approach: designing development around this structure from the outset. The reality may be brutal, but I see it as **an opportunity.**
 >
-> Within a **Loop + Graph co-designed with AI**, humans contribute **insight and judgment**. We design, execute, and validate the entire process together with AI, sustaining a structure that **compounds over time**.
+> Within a **Loop + Graph co-designed with AI**, I contribute **insight and judgment**, while working with AI to design, execute, and validate the entire process. This keeps the structure **compounding over time**.
 >
-> By staying on the trajectory established by this **Compounding Loop + Graph foundation**, I can develop three projects on my own with AI while others need five or six people to deliver one.
+> By staying on the trajectory of this **Compounding Loop + Graph foundation**, I can develop three projects on my own with AI while others need five or six people to deliver one.
 >
-> **Like it or not, once I have seen the Riemann graph, I find myself accepting that this is the only way forward.**
+> **Like it or not, after seeing the Riemann graph, I’ve come to accept that this is the only realistic path forward for me.**
 
 #### Stack
 
