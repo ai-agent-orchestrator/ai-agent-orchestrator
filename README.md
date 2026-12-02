@@ -7,6 +7,12 @@
 </p>
 
 <p align="center">
+  <a href="assets/loop-graph-roadmap.png">
+    <img src="assets/loop-graph-roadmap.png" alt="Loop+Graph roadmap: evolve a personal agent through validation, commercialization, and module reuse." width="900">
+  </a>
+</p>
+
+<p align="center">
   <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
 </p>
 
