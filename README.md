@@ -40,24 +40,16 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>AI-glasses-security-guard</strong></a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>Agent · AI-glasses-security-guard</strong></a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
       <td align="center"><strong>Medical AI</strong></td>
     </tr>
     <tr>
       <td colspan="3">
         <strong>1 + 2 + 3 · 핵심 공통 컨셉 3가지</strong><br><br>
-        <strong>1. Own Loop + Graph Setup</strong><br>
-        Build and evolve my own Loop + Graph.<br>
-        <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/docs/loop-graph-dark.pdf">Loop + Graph field guide</a> · <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/three-domains-evolution.png">Presentation visual</a><br><br>
-        <strong>2. <a href="https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project">AI for ALL (모두의 AI) · Korean government-backed AI-for-All</a></strong><br>
-        Korea’s nationwide, government-backed AI-for-All experiment — launching Dec 15th (target).<br>
-        Market research into Korea's nationwide public AI experiment.<br><br>
-        <strong>3. <a href="https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/SECURITY_CONTROLS.md">NemoClaw (보안)</a></strong><br>
-        Security for multi-agent systems.<br>
-        <a href="https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/SECURITY_CONTROLS.md">Multi-Agent Orchestration Security Controls</a><br>
-        <a href="https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw#security-controls-137">지금까지 개발된 내용 정리표 · 보안 컨트롤 #1–#37</a>
-        · <a href="https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw/blob/main/docs/IMPLEMENTED_FINAL_2026-12-04.md">최종 구현 정리</a>
+        1. my own <strong>compounding Loop + Graph Setup</strong><br>
+        2. <a href="https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw#security-controls-137">NemoClaw : Security for multi-agent systems.</a><br>
+        3. <a href="https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project"><strong>모두의 AI · Korean government-backed AI-for-All</strong></a>
       </td>
     </tr>
   </tbody>
