@@ -1,3 +1,21 @@
+<h2 align="center">Coming Soon — Your AI Glasses Agent, Built for Security.</h2>
+
+<p align="center"><strong>Friend + Secretary + Everything</strong></p>
+
+<p align="center">
+  <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4">
+    <img src="assets/ai-glasses-agent-teaser.gif" alt="AI glasses and phone teaser: happy penguins use the agent on the subway, in the park, at work and at home, then celebrate together." width="900">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4">▶ Watch the teaser · MP4</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard">Explore the project</a>
+</p>
+
+---
+
 **01 / HITL alone gets no free pass. 🙈🫣Prompt → coding → eyeball → re-prompt is a dumb idea.😓🐌🐌 **
 
 😎😍🥰🤩 Multidimensional human insight still has a strong place in the market !! (e.g., regulatory, behavioral, and domain-ontology insight).**
