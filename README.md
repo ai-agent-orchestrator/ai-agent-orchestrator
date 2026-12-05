@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h2 align="center">coming soon..</h2>
+<h2 align="center"><em>coming soon..</em></h2>
 
 <h3 align="center">Your AI Glasses Agent, Built for Security.</h3>
 
@@ -18,17 +18,9 @@
 
 ---
 
-**01 / HITL alone gets no free pass. 🙈🫣Prompt → coding → eyeball → re-prompt is a dumb idea.😓🐌🐌 **
-
-😎😍🥰🤩 Multidimensional human insight still has a strong place in the market !! (e.g., regulatory, behavioral, and domain-ontology insight).**
-
 <p align="center">
-  <img src="assets/three-domains-evolution.png" alt="Three domains: Multi-Agent Core for Korea AI for All, Legal AI and Medical AI. Shared regulation-smart, ontology-driven design with own DB and multilayer security, built on a designed, grilled, feedbacked Loop plus Graph for fast evolution in a fast-moving market." width="900">
-</p>
-
-<p align="center">
-  <a href="assets/loop-graph-roadmap.png">
-    <img src="assets/loop-graph-roadmap.png" alt="Loop+Graph roadmap: evolve a personal agent through validation, commercialization, and module reuse." width="900">
+  <a href="assets/loop-graph-roadmap-01.png">
+    <img src="assets/loop-graph-roadmap-01.png" alt="01 / One Compounding Foundation · Loop + Graph · 2 Months · 3 Projects. 1차: AI glasses multi agent engine. 2차: legal AI 상업화. 3차: medical AI 상업화." width="900">
   </a>
 </p>
 
@@ -42,9 +34,9 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>Agent · AI-glasses-security-guard</strong></a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI</strong></a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI Concept Teaser</strong></a></td>
     </tr>
     <tr>
       <td colspan="3">
@@ -56,6 +48,10 @@
     </tr>
   </tbody>
 </table>
+
+<p align="center">
+  <img src="assets/three-domains-evolution.png" alt="Three domains: Multi-Agent Core for Korea AI for All, Legal AI and Medical AI. Shared regulation-smart, ontology-driven design with own DB and multilayer security, built on a designed, grilled, feedbacked Loop plus Graph for fast evolution in a fast-moving market." width="900">
+</p>
 
 <p align="center">
   <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
