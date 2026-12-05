@@ -1,12 +1,14 @@
-<h2 align="center">Coming Soon — Your AI Glasses Agent, Built for Security.</h2>
-
-<p align="center"><strong>Friend + Secretary + Everything</strong></p>
-
 <p align="center">
   <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4">
     <img src="assets/ai-glasses-agent-teaser.gif" alt="AI glasses and phone teaser: happy penguins use the agent on the subway, in the park, at work and at home, then celebrate together." width="900">
   </a>
 </p>
+
+<h2 align="center">coming soon..</h2>
+
+<h3 align="center">Your AI Glasses Agent, Built for Security.</h3>
+
+<p align="center"><strong>Friend + Secretary + Everything</strong></p>
 
 <p align="center">
   <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4">▶ Watch the teaser · MP4</a>
