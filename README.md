@@ -44,7 +44,7 @@
     <tr>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>Agent · AI-glasses-security-guard</strong></a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
-      <td align="center"><strong>Medical AI</strong></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI</strong></a></td>
     </tr>
     <tr>
       <td colspan="3">
