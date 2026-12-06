@@ -34,7 +34,7 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI Concept Teaser</strong></a></td>
     </tr>
