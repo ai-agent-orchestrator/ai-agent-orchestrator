@@ -65,7 +65,7 @@
 | AI orchestration | [LangChain](https://github.com/ai-agent-orchestrator/langchain-rag-research-agent) · [LangGraph · LangSmith](https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw) · [NVIDIA NeMo Guardrails](https://github.com/ai-agent-orchestrator/legal-intake-fastapi-lab/blob/main/app/security/nemo_adapter.py) |
 | Models | [Claude · Codex · Google Gemini](https://github.com/ai-agent-orchestrator/ai-multi-agent-orchestration#personal-multi-agent-direction) · Meta Llama (Ollama, local) |
 | Data | [Neo4j (Graph DB / GraphRAG) · PostgreSQL](https://github.com/ai-agent-orchestrator/explore-your-little-universe) · [Chroma (Vector DB)](https://github.com/ai-agent-orchestrator/langchain-rag-research-agent) · [JPA / SQL](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice) |
-| Frontend and ops | [React · Vite](https://github.com/ai-agent-orchestrator/explore-your-little-universe) · [Prometheus](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice) · Grafana · [Postman](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice#what-i-actually-tested) |
+| Frontend and ops | [React · Vite](https://github.com/ai-agent-orchestrator/explore-your-little-universe) · [Prometheus · Grafana](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice) · [Postman](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice#what-i-actually-tested) |
 
 <h4>⭐ Fun corner</h4>
 
