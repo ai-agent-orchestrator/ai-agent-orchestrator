@@ -61,11 +61,11 @@
 
 | Area | Tools |
 | --- | --- |
-| Backend | Java 21 · Spring Boot (REST, JPA, Security, Virtual Threads, Actuator) · Python · FastAPI (asyncio, SSE) |
-| AI orchestration | LangChain · LangGraph · LangSmith · NVIDIA NeMo Guardrails |
-| Models | Claude · Codex · Google Gemini · Meta Llama (Ollama, local) |
-| Data | Neo4j (Graph DB / GraphRAG) · PostgreSQL · Chroma (Vector DB) · JPA / SQL |
-| Frontend and ops | React · Vite · Prometheus · Grafana · Postman |
+| Backend | [Java 21 · Virtual Threads](https://github.com/ai-agent-orchestrator/java21-cafe-order-virtual-thread) · [Spring Boot (REST, JPA, Security, Actuator)](https://github.com/ai-agent-orchestrator/legal-ai-intake-system) · [Python · FastAPI (asyncio)](https://github.com/ai-agent-orchestrator/legal-intake-fastapi-lab) · [SSE](https://github.com/ai-agent-orchestrator/legal-ai-intake-system) |
+| AI orchestration | [LangChain](https://github.com/ai-agent-orchestrator/langchain-rag-research-agent) · [LangGraph · LangSmith](https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw) · [NVIDIA NeMo Guardrails](https://github.com/ai-agent-orchestrator/legal-intake-fastapi-lab/blob/main/app/security/nemo_adapter.py) |
+| Models | [Claude · Codex · Google Gemini](https://github.com/ai-agent-orchestrator/ai-multi-agent-orchestration#personal-multi-agent-direction) · Meta Llama (Ollama, local) |
+| Data | [Neo4j (Graph DB / GraphRAG) · PostgreSQL](https://github.com/ai-agent-orchestrator/explore-your-little-universe) · [Chroma (Vector DB)](https://github.com/ai-agent-orchestrator/langchain-rag-research-agent) · [JPA / SQL](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice) |
+| Frontend and ops | [React · Vite](https://github.com/ai-agent-orchestrator/explore-your-little-universe) · [Prometheus](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice) · Grafana · [Postman](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice#what-i-actually-tested) |
 
 <h4>⭐ Fun corner</h4>
 
