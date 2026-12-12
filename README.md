@@ -34,17 +34,11 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a><br>
+        <a href="assets/ai-glasses-competitors-dark.pptx">AI 안경 경쟁 제품 비교 (한국어 PPT)</a><br>
+        <a href="assets/ai-glasses-competitors-dark-en.pptx">AI Glasses Competitive Analysis (English PPT)</a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI Concept Teaser</strong></a></td>
-    </tr>
-    <tr>
-      <td colspan="3">
-        <strong>1 + 2 + 3 · 핵심 공통 컨셉 3가지</strong><br><br>
-        1. my own <strong>compounding Loop + Graph Setup</strong><br>
-        2. <a href="https://github.com/ai-agent-orchestrator/langsmith-multi-agent-nemoclaw#security-controls-137">NemoClaw : Security for multi-agent systems.</a><br>
-        3. <a href="https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project"><strong>모두의 AI · Korean government-backed AI-for-All</strong></a>
-      </td>
     </tr>
   </tbody>
 </table>
