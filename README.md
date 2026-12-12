@@ -4,11 +4,10 @@
   </a>
 </p>
 
-<h2 align="center"><em>coming soon..</em></h2>
+<h2 align="center">펭귄코치 · 모바일·웨어러블 AI 에이전트</h2>
 
-<h3 align="center">Your AI Glasses Agent, Built for Security.</h3>
-
-<p align="center"><strong>Friend + Secretary + Everything</strong></p>
+<p align="center">펭귄코치는 결정적 순간에 작동하는 AI 안경 에이전트입니다.<br>
+필요할 때만 AI를 호출하는 스플릿 컴퓨팅으로 발열, 배터리 소모, 토큰 비용을 줄이도록 설계했습니다.</p>
 
 <p align="center">
   <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4">▶ Watch the teaser · MP4</a>
@@ -22,6 +21,14 @@
   <a href="assets/loop-graph-roadmap-01.png">
     <img src="assets/loop-graph-roadmap-01.png" alt="01 / One Compounding Foundation · Loop + Graph · 2 Months · 3 Projects. 1차: AI glasses multi agent engine. 2차: legal AI 상업화. 3차: medical AI 상업화." width="900">
   </a>
+</p>
+
+<p align="center">
+  <img src="assets/three-domains-evolution.png" alt="Three domains: Multi-Agent Core for Korea AI for All, Legal AI and Medical AI. Shared regulation-smart, ontology-driven design with own DB and multilayer security, built on a designed, grilled, feedbacked Loop plus Graph for fast evolution in a fast-moving market." width="900">
+</p>
+
+<p align="center">
+  <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
 </p>
 
 <table>
@@ -42,14 +49,6 @@
     </tr>
   </tbody>
 </table>
-
-<p align="center">
-  <img src="assets/three-domains-evolution.png" alt="Three domains: Multi-Agent Core for Korea AI for All, Legal AI and Medical AI. Shared regulation-smart, ontology-driven design with own DB and multilayer security, built on a designed, grilled, feedbacked Loop plus Graph for fast evolution in a fast-moving market." width="900">
-</p>
-
-<p align="center">
-  <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
-</p>
 
 #### Stack + Portfolio
 
