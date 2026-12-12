@@ -4,10 +4,26 @@
   </a>
 </p>
 
-<h2 align="center">펭귄코치 · 모바일·웨어러블 AI 에이전트</h2>
+<h2 align="center">Penguin Coach AI Glasses AI Agent (Android) is coming</h2>
 
-<p align="center">펭귄코치는 결정적 순간에 작동하는 AI 안경 에이전트입니다.<br>
-필요할 때만 AI를 호출하는 스플릿 컴퓨팅으로 발열, 배터리 소모, 토큰 비용을 줄이도록 설계했습니다.</p>
+<table>
+  <thead>
+    <tr>
+      <th align="center">1차</th>
+      <th align="center">2차</th>
+      <th align="center">3차</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a><br>
+        <a href="assets/ai-glasses-competitors-dark.pdf">AI 안경 경쟁 제품 비교 (한국어 미리보기)</a><br>
+        <a href="assets/ai-glasses-competitors-dark-en.pdf">AI Glasses Competitive Analysis (English preview)</a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI Concept Teaser</strong></a></td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
   <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4">▶ Watch the teaser · MP4</a>
@@ -30,25 +46,6 @@
 <p align="center">
   <img src="assets/market-acceleration.png" alt="Market environment: conceptual acceleration curve, AI-assisted Riemann proof verification and Korea AI for All December 15 target launch. HITL alone gets no free pass. Fast evolution through a designed, grilled, feedbacked Loop plus Graph." width="900">
 </p>
-
-<table>
-  <thead>
-    <tr>
-      <th align="center">1차</th>
-      <th align="center">2차</th>
-      <th align="center">3차</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a><br>
-        <a href="assets/ai-glasses-competitors-dark.pdf">AI 안경 경쟁 제품 비교 (한국어 미리보기)</a><br>
-        <a href="assets/ai-glasses-competitors-dark-en.pdf">AI Glasses Competitive Analysis (English preview)</a></td>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI Concept Teaser</strong></a></td>
-    </tr>
-  </tbody>
-</table>
 
 #### Stack + Portfolio
 
