@@ -35,8 +35,13 @@
 
 <p align="center">
   <a href="assets/loop-graph-roadmap-01.png">
-    <img src="assets/loop-graph-roadmap-01.png" alt="01 / One Compounding Foundation · Loop + Graph · 2 Months · 3 Projects. 1차: AI glasses multi agent engine. 2차: legal AI 상업화. 3차: medical AI 상업화. 공통 흐름: /draft → /grillme (3개 AI) → /plan + /checklist (opus-fable) → /nightcoding → aws + marketing." width="900">
+    <img src="assets/loop-graph-roadmap-01.png" alt="01 / One Compounding Foundation · Loop + Graph · 2 Months · 3 Projects. 1차: AI glasses multi agent engine. 2차: legal AI 상업화. 3차: medical AI 상업화. 공통 흐름: /draft → /grillme → /plan git → NightCoder → /build → /merge." width="900">
   </a>
+</p>
+
+<p align="center">
+  <code>/draft → /grillme → /plan git → NightCoder → /build → /merge</code><br>
+  <a href="https://github.com/ai-agent-orchestrator/grill-me-loop/blob/main/docs/LOOP-PROCESS-v2.md">Loop v2 최종안</a>
 </p>
 
 <p align="center">
