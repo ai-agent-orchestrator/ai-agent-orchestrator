@@ -43,7 +43,7 @@
 
 <p align="center">
   <code>/draft → /grillme → /plan git → NightCoder → /build → /merge</code><br>
-  <a href="https://github.com/ai-agent-orchestrator/grill-me-loop/blob/main/docs/LOOP-PROCESS-v2.md">Loop v2 최종안</a>
+ 
 </p>
 
 <p align="center">
