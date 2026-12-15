@@ -11,7 +11,7 @@ Builders, researchers, and curious Android users are welcome. Try it in your dai
 - [**Product Teaser (AI Glasses & Agent)**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard)
 - [**Competitive Analysis**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf)
 - [**Korea AI Market Thesis**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project)
-- [**Email**](mailto:penguincoach.ai@gmail.com)
+- **Email** · [penguincoach.ai@gmail.com](mailto:penguincoach.ai@gmail.com)
 
 ---
 
