@@ -9,7 +9,7 @@ We’re inviting **25 Android testers** to try PenguinCoach.ai, a mobile AI agen
 Builders, researchers, and curious Android users are welcome. Try it in your daily routine and tell us what helps, what feels clunky, and what you’d want it to do next.
 
 - [**Product Teaser (AI Glasses & Agent)**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard)
-- [**Competitive Analysis**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf)
+- ⭐ [**Competitive Analysis**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf)
 - [**South Korea’s AI Agent Market : AI-for-ALL-agent-project**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project)
 - **Email** · [penguincoach.ai@gmail.com](mailto:penguincoach.ai@gmail.com)
 
