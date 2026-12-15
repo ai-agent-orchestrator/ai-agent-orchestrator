@@ -23,7 +23,7 @@
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI Concept Teaser</strong></a></td>
     </tr>
     <tr>
-      <td align="center" colspan="3">⭐ <a href="assets/south-korea-ai-agent-market-dark.pptx"><strong>South Korea's AI Agent Market</strong></a></td>
+      <td align="center" colspan="3">⭐ <a href="https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project"><strong>South Korea’s AI Agent Market : AI-for-ALL-agent-project</strong></a></td>
     </tr>
   </tbody>
 </table>
