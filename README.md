@@ -1,3 +1,17 @@
+<h1><img src="./assets/penguin-kendo-large-caption.webp" width="112" align="middle" alt="Animated PenguinCoach mascot"> PenguinCoach.ai · Android Closed Beta</h1>
+
+We’re inviting **25 Android testers** to try PenguinCoach.ai, a mobile AI agent for smart glasses designed to help with everyday tasks. 😎
+
+> [!IMPORTANT]
+> ## 👉 [Join Official Tester Group (10 sec)](https://groups.google.com/u/2/g/penguincoach-testers)
+> Join with the Google account you use for Google Play to receive beta access instructions.
+
+Builders, researchers, and curious Android users are welcome. Try it in your daily routine and tell us what helps, what feels clunky, and what you’d want it to do next.
+
+[Product teaser](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) · [Market research PDF](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf) · [Email us](mailto:penguincoach.ai@gmail.com)
+
+---
+
 <p align="center">
   <a href="https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/raw/refs/heads/main/assets/ai-glasses-agent-teaser.mp4">
     <img src="assets/ai-glasses-agent-teaser.gif" alt="AI glasses and phone teaser: happy penguins use the agent on the subway, in the park, at work and at home, then celebrate together." width="900">
