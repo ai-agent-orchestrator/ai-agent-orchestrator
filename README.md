@@ -6,7 +6,7 @@ We’re inviting **25 Android testers** to try PenguinCoach.ai, a mobile AI agen
 > ## 👉 [Join Closed Beta Group (10 sec)](https://groups.google.com/u/2/g/penguincoach-testers)
 > Join with the Google account you use for Google Play to receive beta access instructions.
 >
-> [**Download the English PowerPoint (.pptx)**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/penguin-coach-presentation-en.pptx)
+> [**Download the English PowerPoint (.pptx)**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/PenguinCoach-English.pptx)
 
 Builders, researchers, and curious Android users are welcome. Try it in your daily routine and tell us what helps, what feels clunky, and what you’d want it to do next.
 
