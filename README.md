@@ -3,12 +3,15 @@
 We’re inviting **25 Android testers** to try PenguinCoach.ai, a mobile AI agent for smart glasses designed to help with everyday tasks. 😎
 
 > [!IMPORTANT]
-> ## 👉 [Join Official Tester Group (10 sec)](https://groups.google.com/u/2/g/penguincoach-testers)
+> ## 👉 [Join Closed Beta Group (10 sec)](https://groups.google.com/u/2/g/penguincoach-testers)
 > Join with the Google account you use for Google Play to receive beta access instructions.
 
 Builders, researchers, and curious Android users are welcome. Try it in your daily routine and tell us what helps, what feels clunky, and what you’d want it to do next.
 
-[Product teaser](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) · [Market research PDF](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf) · [Email us](mailto:penguincoach.ai@gmail.com)
+- [**Product Teaser (AI Glasses & Agent)**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard)
+- [**Competitive Analysis**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf)
+- [**Korea AI Market Thesis**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project)
+- [**Email**](mailto:penguincoach.ai@gmail.com)
 
 ---
 
