@@ -38,7 +38,7 @@ Builders, researchers, and curious Android users are welcome. Try it in your dai
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/ai-glasses-security-guard"><strong>AI Glasses Multi-Agent Engine · Teaser</strong></a><br>
         <a href="assets/ai-glasses-competitors-dark.pdf">AI 안경 경쟁 제품 비교 (한국어 미리보기)</a><br>
         <a href="assets/ai-glasses-competitors-dark-en.pdf">AI Glasses Competitive Analysis (English preview)</a></td>
-      <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-ai-intake-system"><strong>Legal AI (Intake System)</strong></a></td>
+      <td align="center"><a href="https://github.com/ai-agent-orchestrator/legal-security-refactor"><strong>Legal AI (Intake System)</strong></a></td>
       <td align="center"><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#readme"><strong>Medical AI Concept Teaser</strong></a></td>
     </tr>
     <tr>
