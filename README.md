@@ -62,7 +62,7 @@ Builders, researchers, and curious Android users are welcome. Try it in your dai
 </p>
 
 <p align="center">
-  <code>/draft → /grillme → /plan git → NightCoder → /build → /merge</code><br>
+  <code>/draft → /grillme → /plan git → NightCoder → /build → /merge -> /security </code><br>
  
 </p>
 
