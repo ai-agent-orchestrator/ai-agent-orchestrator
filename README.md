@@ -1,19 +1,17 @@
-<h1><img src="./assets/penguin-kendo-large-caption.webp" width="112" align="middle" alt="Animated PenguinCoach mascot"> PenguinCoach.ai · Android Closed Beta</h1>
+# PenguinCoach.ai · Android Closed Beta
 
-We’re inviting **25 Android testers** to try PenguinCoach.ai, a mobile AI agent for smart glasses designed to help with everyday tasks. 😎
+<table>
+  <tr>
+    <td valign="middle"><img src="./assets/penguin-kendo-large-caption.webp" width="112" alt="Animated PenguinCoach penguin sparring"></td>
+    <td><img src="./assets/penguincoach-patent-portfolio.png" width="760" alt="PenguinCoach.ai patent portfolio: four pending Korean applications for document linking, personal data isolation, expert-controlled generation, and AI concurrency and budget control"></td>
+  </tr>
+</table>
 
-> [!IMPORTANT]
-> ## 👉 [Join Closed Beta Group (10 sec)](https://groups.google.com/u/2/g/penguincoach-testers)
-> Join with the Google account you use for Google Play to receive beta access instructions.
->
-> [**Download the English PowerPoint (.pptx)**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/PenguinCoach-English.pptx)
+PenguinCoach.ai is a mobile AI agent for smart glasses. The Android closed beta is open to **25 testers**.
 
-Builders, researchers, and curious Android users are welcome. Try it in your daily routine and tell us what helps, what feels clunky, and what you’d want it to do next.
+**[Join the Android closed beta](https://groups.google.com/u/2/g/penguincoach-testers)** with the Google account you use for Google Play.
 
-- [**Product Teaser (AI Glasses & Agent)**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard)
-- ⭐ [**Competitive Analysis**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf)
-- [**South Korea’s AI Agent Market : AI-for-ALL-agent-project**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project)
-- **Email** · [penguincoach.ai@gmail.com](mailto:penguincoach.ai@gmail.com)
+[English deck](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/PenguinCoach-English.pptx) · [Product teaser](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) · [Competitive analysis](./assets/ai-glasses-competitors-dark-en.pdf) · [South Korea’s AI agent market](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) · [Email](mailto:penguincoach.ai@gmail.com)
 
 ---
 
@@ -22,8 +20,6 @@ Builders, researchers, and curious Android users are welcome. Try it in your dai
     <img src="assets/ai-glasses-agent-teaser.gif" alt="AI glasses and phone teaser: happy penguins use the agent on the subway, in the park, at work and at home, then celebrate together." width="900">
   </a>
 </p>
-
-<h2 align="center">Penguin Coach AI Glasses AI Agent (Android) is coming</h2>
 
 <table>
   <thead>
