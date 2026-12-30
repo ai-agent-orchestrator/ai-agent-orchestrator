@@ -1,5 +1,3 @@
-# PenguinCoach.ai · Android Closed Beta
-
 <table>
   <tr>
     <td valign="middle"><img src="./assets/penguin-kendo-large-caption.webp" width="112" alt="Animated PenguinCoach penguin sparring"></td>
@@ -7,9 +5,13 @@
   </tr>
 </table>
 
-PenguinCoach.ai is a mobile AI agent for smart glasses. The Android closed beta is open to **25 testers**.
+# PenguinCoach.ai · Android Closed Beta
 
-**[Join the Android closed beta](https://groups.google.com/u/2/g/penguincoach-testers)** with the Google account you use for Google Play.
+We’re recruiting **25 Android testers** to try PenguinCoach.ai, our mobile AI agent for smart glasses.
+
+[![Join the Android closed beta](./assets/join-android-closed-beta.svg)](https://groups.google.com/u/2/g/penguincoach-testers)
+
+**Use the Google account you use for Google Play.** The group provides beta access instructions.
 
 [English deck](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/PenguinCoach-English.pptx) · [Product teaser](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) · [Competitive analysis](./assets/ai-glasses-competitors-dark-en.pdf) · [South Korea’s AI agent market](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) · [Email](mailto:penguincoach.ai@gmail.com)
 
