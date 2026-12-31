@@ -1,4 +1,6 @@
 
+<img width="1800" height="1310" alt="PenguinCoach_IP_Portfolio_2026_EN" src="https://github.com/user-attachments/assets/60456932-d805-4ef3-8f01-343f29864b10" />
+
 
 # PenguinCoach.ai · Android Closed Beta
 
