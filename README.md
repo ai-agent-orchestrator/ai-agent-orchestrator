@@ -1,8 +1,10 @@
 
-<img width="1800" height="1310" alt="PenguinCoach_IP_Portfolio_2026_EN" src="https://github.com/user-attachments/assets/60456932-d805-4ef3-8f01-343f29864b10" />
+😎🥰🤩
+<img width="1800" height="1310" alt="PenguinCoach_IP_Portfolio_2026_EN" src="https://github.com/user-attachments/assets/6f63361f-5acd-4f82-80a3-88952ac81b4d" />
 
 
-# PenguinCoach.ai · Android Closed Beta
+
+🤩🥰😎# PenguinCoach.ai · Android Closed Beta
 
 We’re recruiting **25 Android testers** to try PenguinCoach.ai, our mobile AI agent for smart glasses.
 
