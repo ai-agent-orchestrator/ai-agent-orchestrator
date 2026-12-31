@@ -1,9 +1,4 @@
-<table>
-  <tr>
-    <td valign="middle"><img src="./assets/penguin-kendo-large-caption.webp" width="112" alt="Animated PenguinCoach penguin sparring"></td>
-    <td><img src="./assets/penguincoach-patent-portfolio.png" width="760" alt="PenguinCoach.ai patent portfolio: four pending Korean applications for document linking, personal data isolation, expert-controlled generation, and AI concurrency and budget control"></td>
-  </tr>
-</table>
+
 
 # PenguinCoach.ai · Android Closed Beta
 
