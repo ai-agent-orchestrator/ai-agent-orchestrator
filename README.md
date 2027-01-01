@@ -25,7 +25,7 @@
   </tr>
 </table>
 
-[**🇰🇷 South Korea’s AI agent market**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) · [**✉️ Email**](mailto:penguincoach.ai@gmail.com)
+[**IP Portfolio (PDF)**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/IP_Portfolio_Dark.pdf) · [**🇰🇷 South Korea’s AI agent market**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) · [**✉️ Email**](mailto:penguincoach.ai@gmail.com)
 
 ---
 
