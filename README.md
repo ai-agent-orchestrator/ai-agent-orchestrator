@@ -1,7 +1,7 @@
 
 😎🥰🤩
 
-[IP_Portfolio_Dark.pptx](https://github.com/user-attachments/files/37073629/IP_Portfolio_Dark.pptx)
+
 
 
 
