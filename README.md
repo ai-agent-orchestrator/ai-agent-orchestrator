@@ -1,6 +1,11 @@
 
 😎🥰🤩
-<img width="1800" height="1310" alt="PenguinCoach_IP_Portfolio_2026_EN" src="https://github.com/user-attachments/assets/6f63361f-5acd-4f82-80a3-88952ac81b4d" />
+<table>
+  <tr>
+    <td valign="middle"><img src="./assets/penguin-kendo-large-caption.webp" width="112" alt="Animated PenguinCoach penguin: May the Force be with you"></td>
+    <td><img width="760" alt="PenguinCoach_IP_Portfolio_2026_EN" src="https://github.com/user-attachments/assets/6f63361f-5acd-4f82-80a3-88952ac81b4d" /></td>
+  </tr>
+</table>
 
 
 
