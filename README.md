@@ -8,7 +8,7 @@
 <table>
   <tr>
     <td valign="middle"><img src="./assets/penguin-kendo-large-caption.webp" width="76" alt="Animated PenguinCoach penguin: May the Force be with you"></td>
-    <td valign="middle"><a href="https://groups.google.com/u/2/g/penguincoach-testers"><img src="./assets/join-android-closed-beta.svg" width="560" alt="Join the Android closed beta"></a></td>
+    <td valign="middle"><a href="https://groups.google.com/u/2/g/penguincoach-testers"><img src="https://raw.githubusercontent.com/ai-agent-orchestrator/ai-agent-orchestrator/e792f76bfec846d70fe853da639afb63d993a39a/assets/join-android-closed-beta.svg" width="560" alt="Join the Android closed beta"></a></td>
   </tr>
 </table>
 
