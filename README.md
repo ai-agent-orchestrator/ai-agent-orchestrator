@@ -66,12 +66,6 @@
   <a href="assets/loop-graph-roadmap-01.png">
     <img src="https://raw.githubusercontent.com/ai-agent-orchestrator/ai-agent-orchestrator/2070bbf3d897c759743b8cf7a1b1cd4ca8da2842/assets/loop-graph-roadmap-01.png" alt="01 / One Compounding Foundation · Loop + Graph · 2 Months · 3 Projects. 1차: AI glasses multi agent engine. 2차: legal AI 상업화. 3차: medical AI 상업화. 공통 흐름: /draft → /grillme → /plan git → NightCoder → /build → /merge." width="900">
   </a>
-</p>
-
-<p align="center">
-  <code>/draft → /grillme → /plan git → NightCoder → /build → /merge -> /security </code><br>
- 
-</p>
 
 <p align="center">
   <img src="assets/three-domains-evolution.png" alt="Three domains: Multi-Agent Core for Korea AI for All, Legal AI and Medical AI. Shared regulation-smart, ontology-driven design with own DB and multilayer security, built on a designed, grilled, feedbacked Loop plus Graph for fast evolution in a fast-moving market." width="900">
