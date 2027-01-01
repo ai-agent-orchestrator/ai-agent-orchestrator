@@ -1,19 +1,18 @@
 
 😎🥰🤩
-<table>
-  <tr>
-    <td valign="middle"><img src="./assets/penguin-kendo-large-caption.webp" width="112" alt="Animated PenguinCoach penguin: May the Force be with you"></td>
-    <td><img width="760" alt="PenguinCoach_IP_Portfolio_2026_EN" src="https://github.com/user-attachments/assets/6f63361f-5acd-4f82-80a3-88952ac81b4d" /></td>
-  </tr>
-</table>
 
+<img width="900" alt="PenguinCoach IP portfolio · 2026" src="https://github.com/user-attachments/assets/6f63361f-5acd-4f82-80a3-88952ac81b4d" />
 
+🤩🥰😎
 
-🤩🥰😎# PenguinCoach.ai · Android Closed Beta
+# PenguinCoach.ai · Android Closed Beta
 
 We’re recruiting **25 Android testers** to try PenguinCoach.ai, our mobile AI agent for smart glasses.
 
-[![Join the Android closed beta](./assets/join-android-closed-beta.svg)](https://groups.google.com/u/2/g/penguincoach-testers)
+<p>
+  <img src="./assets/penguin-kendo-large-caption.webp" width="88" alt="Animated PenguinCoach penguin: May the Force be with you">
+  <a href="https://groups.google.com/u/2/g/penguincoach-testers"><img src="./assets/join-android-closed-beta.svg" width="680" alt="Join the Android closed beta"></a>
+</p>
 
 **Use the Google account you use for Google Play.** The group provides beta access instructions.
 
