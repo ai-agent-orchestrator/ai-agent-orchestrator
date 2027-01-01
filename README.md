@@ -3,20 +3,18 @@
 
 <img width="900" alt="PenguinCoach IP portfolio · 2026" src="https://github.com/user-attachments/assets/6f63361f-5acd-4f82-80a3-88952ac81b4d" />
 
-🤩🥰😎
+# 🤩🥰😎 PenguinCoach.ai · Android Closed Beta
 
-# PenguinCoach.ai · Android Closed Beta
+<table>
+  <tr>
+    <td valign="middle"><img src="./assets/penguin-kendo-large-caption.webp" width="76" alt="Animated PenguinCoach penguin: May the Force be with you"></td>
+    <td valign="middle"><a href="https://groups.google.com/u/2/g/penguincoach-testers"><img src="./assets/join-android-closed-beta.svg" width="560" alt="Join the Android closed beta"></a></td>
+  </tr>
+</table>
 
-We’re recruiting **25 Android testers** to try PenguinCoach.ai, our mobile AI agent for smart glasses.
+**testers** to try PenguinCoach.ai, our mobile AI agent for smart glasses.
 
-<p>
-  <img src="./assets/penguin-kendo-large-caption.webp" width="88" alt="Animated PenguinCoach penguin: May the Force be with you">
-  <a href="https://groups.google.com/u/2/g/penguincoach-testers"><img src="./assets/join-android-closed-beta.svg" width="680" alt="Join the Android closed beta"></a>
-</p>
-
-**Use the Google account you use for Google Play.** The group provides beta access instructions.
-
-[English deck](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/PenguinCoach-English.pptx) · [Product teaser](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) · [Competitive analysis](./assets/ai-glasses-competitors-dark-en.pdf) · [South Korea’s AI agent market](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) · [Email](mailto:penguincoach.ai@gmail.com)
+[**📊 English deck**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/PenguinCoach-English.pptx) · [**🎬 Product teaser**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) · [**📈 Competitive analysis**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/assets/ai-glasses-competitors-dark-en.pdf) · [**🇰🇷 South Korea’s AI agent market**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) · [**✉️ Email**](mailto:penguincoach.ai@gmail.com)
 
 ---
 
