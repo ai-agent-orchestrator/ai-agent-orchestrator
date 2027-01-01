@@ -1,9 +1,7 @@
 
 😎🥰🤩
 
-
-<img width="1079" height="610" alt="image" src="https://github.com/user-attachments/assets/7fe6e564-c441-4e63-bc04-7332f6535475" />
-
+<img width="843" height="612" alt="image" src="https://github.com/user-attachments/assets/24f82599-27d5-4d6e-a336-0d0d4d7246f2" />
 
 
 
