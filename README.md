@@ -1,7 +1,8 @@
 
 😎🥰🤩
 
-<img width="900" alt="PenguinCoach IP portfolio · 2026" src="https://github.com/user-attachments/assets/6f63361f-5acd-4f82-80a3-88952ac81b4d" />
+[IP_Portfolio_Dark.pdf](https://github.com/user-attachments/files/37073587/IP_Portfolio_Dark.pdf)
+
 
 # 🤩🥰😎 PenguinCoach.ai · Android Closed Beta
 
